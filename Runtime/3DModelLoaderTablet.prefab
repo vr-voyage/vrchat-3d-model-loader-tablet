@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6426891688265062788}
   - component: {fileID: 2685535284053134070}
   m_Layer: 0
-  m_Name: 3DModelLoader-EditorTabletMode
+  m_Name: 3DModelLoaderTablet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -78,6 +78,7 @@ MonoBehaviour:
   interactText: Use
   interactTextGO: {fileID: 0}
   proximity: 2
+  OutlineRenderers: []
   SynchronizePosition: 0
   AllowCollisionOwnershipTransfer: 0
   Reliable: 0
@@ -330,12 +331,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 35641a358765b1d4f82551b54fc530eb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!4 &8706823880128913015 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5918610649942399005, guid: 00ea5165fa7cbb34a8237dd08436b3be,
-    type: 3}
-  m_PrefabInstance: {fileID: 3096219482907068010}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &9076999074374163949 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6269012502228425607, guid: 00ea5165fa7cbb34a8237dd08436b3be,
@@ -783,17 +778,6 @@ PrefabInstance:
       propertyPath: serializationData.Prefab
       value: 
       objectReference: {fileID: 3365204318691881557, guid: c1f2e63dfb8958a4284826a1fc5d12ff,
-        type: 3}
-    - target: {fileID: 3542331404128920991, guid: c1f2e63dfb8958a4284826a1fc5d12ff,
-        type: 3}
-      propertyPath: cameraAxis
-      value: 
-      objectReference: {fileID: 8706823880128913015}
-    - target: {fileID: 3542331404128920991, guid: c1f2e63dfb8958a4284826a1fc5d12ff,
-        type: 3}
-      propertyPath: serializationData.Prefab
-      value: 
-      objectReference: {fileID: 3542331404128920991, guid: c1f2e63dfb8958a4284826a1fc5d12ff,
         type: 3}
     - target: {fileID: 3851186522618555408, guid: c1f2e63dfb8958a4284826a1fc5d12ff,
         type: 3}

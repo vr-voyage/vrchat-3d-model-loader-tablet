@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: NodeInspectorMeshColliderController
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: ba2fd5d811c97b445b7212854ee06f12,
+  serializedUdonProgramAsset: {fileID: 11400000, guid: dcfe2699fd3724f498bcfd998a369a37,
     type: 2}
   udonAssembly: 
   assemblyError: 

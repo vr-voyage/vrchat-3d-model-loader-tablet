@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: SetLocationByRaycast
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: 71469481737422a439ca61f1dda3a27e,
+  serializedUdonProgramAsset: {fileID: 11400000, guid: 052b1d6ef8884c541b1b2c65242a37db,
     type: 2}
   udonAssembly: 
   assemblyError: 

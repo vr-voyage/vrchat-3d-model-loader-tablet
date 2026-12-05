@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c333ccfdd0cbdbc4ca30cef2dd6e6b9b, type: 3}
   m_Name: LoadStatusController
   m_EditorClassIdentifier: 
-  serializedUdonProgramAsset: {fileID: 11400000, guid: 5265da1ebfb8a3141a7cb59d374b6db0,
+  serializedUdonProgramAsset: {fileID: 11400000, guid: 5e93d94fe2810d7448409b787093a009,
     type: 2}
   udonAssembly: 
   assemblyError: 

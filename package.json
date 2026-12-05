@@ -1,7 +1,7 @@
 {
   "name": "io.github.vr-voyage.3d-model-loader.tablet",
-  "displayName": "Voyage 3D Model Loader Tablet",
-  "version": "1.0.0",
+  "displayName": "Voyage 3D Model Loader Tablet - リッタブ",
+  "version": "1.0.1",
   "description": "Provides a tablet to load 3D Models in-game",
   "gitDependencies": {},
   "vpmDependencies": {
